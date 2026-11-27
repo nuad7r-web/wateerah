@@ -19,6 +19,7 @@ NAV_OPTIONS = [
     "Home",
     "Dashboard",
     "Analyze My Habits",
+    "Model Insights",
     "About",
 ]
 
@@ -43,5 +44,7 @@ elif selected_page == "Dashboard":
   dashboard.render(ROOT)
 elif selected_page == "Analyze My Habits":
   analyze.render(ROOT)
+elif selected_page == "Model Insights":
+    model_insights.render()
 else:
   about.render(ROOT)
