@@ -1,0 +1,47 @@
+{
+    "features": [
+        "study_hours_per_day",
+        "class_attendance_percent",
+        "sleep_hours",
+        "screen_time_hours"
+    ],
+    "best_k": 3,
+    "iqr_lower": {
+        "study_hours_per_day": -0.5,
+        "class_attendance_percent": 60.0,
+        "sleep_hours": 3.8000000000000007,
+        "screen_time_hours": 0.6000000000000005
+    },
+    "iqr_upper": {
+        "study_hours_per_day": 7.5,
+        "class_attendance_percent": 124.0,
+        "sleep_hours": 10.2,
+        "screen_time_hours": 11.0
+    },
+    "cluster_profiles": {
+        "0": {
+            "study_hours_per_day": 2.0733,
+            "class_attendance_percent": 78.7882,
+            "sleep_hours": 6.8054,
+            "screen_time_hours": 6.1618,
+            "GPA": 3.2247,
+            "size": 3225
+        },
+        "1": {
+            "study_hours_per_day": 4.3005,
+            "class_attendance_percent": 96.1304,
+            "sleep_hours": 7.6999,
+            "screen_time_hours": 6.9286,
+            "GPA": 3.8144,
+            "size": 3374
+        },
+        "2": {
+            "study_hours_per_day": 4.0866,
+            "class_attendance_percent": 95.9859,
+            "sleep_hours": 6.5309,
+            "screen_time_hours": 4.3094,
+            "GPA": 3.7948,
+            "size": 3401
+        }
+    }
+}
