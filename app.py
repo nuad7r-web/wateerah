@@ -45,6 +45,6 @@ elif selected_page == "Dashboard":
 elif selected_page == "Analyze My Habits":
   analyze.render(ROOT)
 elif selected_page == "Model Insights":
-    model_insights.render()
+    model_insights.render(ROOT)
 else:
   about.render(ROOT)
