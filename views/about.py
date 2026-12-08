@@ -32,22 +32,22 @@ def render(root: Path) -> None:
   st.markdown("### Team Contributions (4 Students)")
   team = [
       (
-          "Student 1",
+          "Bushra Saleh",
           "Exploratory Data Analysis (EDA), data cleaning, and initial feature"
           " inspection.",
       ),
       (
-          "Student 2",
+          "Lujain Saad",
           "Data partitioning, IQR outlier handling, and StandardScaler"
           " preprocessing pipeline.",
       ),
       (
-          "Student 3",
+          "Nouran Mohammed",
           "Clustering model training (K-Means, Ward, GMM), metric evaluation,"
           " and cluster profiling.",
       ),
       (
-          "Student 4",
+          "Salma Atef",
           "UI/UX design, Streamlit web architecture, interactive Plotly"
           " dashboards, and ML integration.",
       ),
